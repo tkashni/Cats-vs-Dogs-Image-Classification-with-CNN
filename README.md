@@ -1,4 +1,4 @@
-# Cats-vs-Dogs-Image-Classification-with-CNN
+# Cats vs Dogs Image Classification using CNN | Deep Learning Project with Python & TensorFlow
 A Convolutional Neural Network (CNN) model for binary image classification that distinguishes between cats and dogs using the TensorFlow/Keras framework.
 A deep learning project that implements a Convolutional Neural Network (CNN) for binary image classification to distinguish between cats and dogs.
 
